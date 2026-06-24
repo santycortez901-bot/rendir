@@ -1,0 +1,40 @@
+<div class="productos-container">
+
+  @for (p of Productos; track $index) {
+  @if (p.disponibilidad) {
+
+  <div class="producto-card">
+
+    <div class="producto-img">
+      <img [src]="p.img" [alt]="p.nombre">
+    </div>
+
+    <div class="producto-info">
+
+      <h5>{{p.nombre}}</h5>
+
+      <span class="stock">
+        Disponible
+      </span>
+
+      <button  class="icon-btn" (click)="agregarFavorito(p)">
+        ❤️
+      </button>
+      <p class="precio">
+        ${{p.precio}}
+
+      </p>
+
+
+      <button class="btn-carrito"  (click)="agregarCarrito(p)">
+        Agregar al carrito
+      </button>
+
+    </div>
+
+  </div>
+
+  }
+  }
+
+</div>

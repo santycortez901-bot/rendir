@@ -1,0 +1,167 @@
+.carrito-container{
+    max-width:1200px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.titulo-carrito{
+    color:#1f4f8f;
+    font-size:2.5rem;
+    font-weight:800;
+    margin-bottom:25px;
+}
+
+/* TABLA */
+
+.tabla-carrito{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.tabla-carrito thead{
+    background:linear-gradient(
+        135deg,
+        #1f4f8f,
+        #2b73b6
+    );
+}
+
+.tabla-carrito th{
+    color:white;
+    padding:18px;
+    text-align:left;
+}
+
+.tabla-carrito td{
+    padding:18px;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.tabla-carrito tr:hover{
+    background:#f8fbff;
+}
+
+/* INPUT */
+
+.butons{
+   
+    width:80px;
+    padding:3px;
+    border:2px solid #dbeafe;
+    border-radius:10px;
+    outline:none;
+    
+}
+
+.inputs[type="number"]{
+    width:80px;
+    padding:10px;
+    border:2px solid #dbeafe;
+    border-radius:10px;
+    outline:none;
+}
+
+.inputs[type="number"]:focus{
+    border-color:#2b73b6;
+}
+
+/* BOTONES */
+
+.btn-eliminar{
+    border:none;
+    padding:10px 15px;
+    border-radius:10px;
+    background:#ef4444;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-eliminar:hover{
+    background:#dc2626;
+}
+
+.resumen-compra{
+    margin-top:25px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.resumen-compra h3{
+    color:#1f4f8f;
+    font-size:1.8rem;
+}
+
+.btn-comprar{
+    border:none;
+    padding:14px 25px;
+    border-radius:12px;
+
+    background:linear-gradient(
+        135deg,
+        #2b73b6,
+        #1f4f8f
+    );
+
+    color:white;
+    font-size:1rem;
+    font-weight:600;
+
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-comprar:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 20px rgba(31,79,143,.25);
+}
+
+/* CARRITO VACIO */
+
+.carrito-vacio{
+    background:white;
+    border-radius:20px;
+    padding:60px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.icono-vacio{
+    font-size:5rem;
+    margin-bottom:15px;
+}
+
+.carrito-vacio h3{
+    color:#1f4f8f;
+    margin-bottom:10px;
+}
+
+.carrito-vacio p{
+    color:#64748b;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .tabla-carrito{
+        display:block;
+        overflow-x:auto;
+    }
+
+    .resumen-compra{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .btn-comprar{
+        width:100%;
+    }
+
+}

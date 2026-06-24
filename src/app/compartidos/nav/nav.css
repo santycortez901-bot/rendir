@@ -1,0 +1,158 @@
+:host{
+    display:block;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.navbar{
+    height:80px;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+/* LOGO */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    cursor:pointer;
+}
+
+.logo img{
+    width:45px;
+    height:45px;
+    object-fit:contain;
+}
+
+.logo span{
+    font-size:1.3rem;
+    font-weight:800;
+    color:#1f4f8f;
+    letter-spacing:1px;
+}
+
+/* LINKS */
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#475569;
+    font-weight:600;
+    font-size:1rem;
+    position:relative;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#1f4f8f;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:3px;
+    border-radius:10px;
+    background:#2b73b6;
+    transition:.3s;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after{
+    width:100%;
+}
+
+.nav-links a.active{
+    color:#1f4f8f;
+}
+
+/* ACCIONES */
+
+.acciones{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.icon-btn{
+    position:relative;
+    text-decoration:none;
+    font-size:1.4rem;
+    background:#f5f9ff;
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:.3s;
+}
+
+.icon-btn:hover{
+    background:#e4eefb;
+    transform:translateY(-3px);
+}
+
+.contador{
+    position:absolute;
+    top:-5px;
+    right:-5px;
+    width:22px;
+    height:22px;
+    border-radius:50%;
+    background:#1f4f8f;
+    color:white;
+    font-size:.75rem;
+    font-weight:700;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .navbar{
+        padding:0 20px;
+        flex-wrap:wrap;
+        height:auto;
+        gap:15px;
+        padding-top:15px;
+        padding-bottom:15px;
+    }
+
+    .logo{
+        width:100%;
+        justify-content:center;
+    }
+
+    .nav-links{
+        width:100%;
+        justify-content:center;
+        gap:20px;
+        flex-wrap:wrap;
+    }
+
+    .acciones{
+        width:100%;
+        justify-content:center;
+    }
+
+    .logo span{
+        font-size:1.1rem;
+    }
+}

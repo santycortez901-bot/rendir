@@ -1,0 +1,86 @@
+<div class="favoritos-container">
+
+    <h2 class="titulo-favoritos">
+        Mis Favoritos
+    </h2>
+
+    @if(favoritosCarrito.length > 0){
+
+        <div class="productos-grid">
+
+            @for(p of favoritosCarrito; track $index){
+
+                <div class="producto-card">
+
+                    <div class="producto-img">
+
+                        <img
+                            [src]="p.img"
+                            [alt]="p.nombre">
+
+                        <button
+                            class="btn-favorito"
+                            title="Quitar de favoritos">
+
+                            ❤
+
+                        </button>
+
+                    </div>
+
+                    <div class="producto-info">
+
+                        <h3>
+                            {{p.nombre}}
+                        </h3>
+
+                        <span class="stock">
+                            Disponible
+                        </span>
+
+                        <p class="precio">
+                            ${{p.precio}}
+                        </p>
+
+                        <div class="acciones">
+
+                            <button
+                                class="btn-carrito" (click)="eliminar(p.id)">
+
+                                eliminar favoritos
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            }
+
+        </div>
+
+    }
+
+    @else{
+
+        <div class="favoritos-vacio">
+
+            <div class="icono-vacio">
+                ❤
+            </div>
+
+            <h3>
+                No tienes favoritos
+            </h3>
+
+            <p>
+                Guarda productos en favoritos para encontrarlos rápidamente.
+            </p>
+
+        </div>
+
+    }
+
+</div>

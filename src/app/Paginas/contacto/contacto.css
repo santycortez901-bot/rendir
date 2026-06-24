@@ -1,0 +1,161 @@
+:host{
+    display:block;
+    background:#f5f9ff;
+    min-height:100vh;
+    padding:40px 20px;
+}
+
+.contacto-container{
+    max-width:1400px;
+    margin:auto;
+}
+
+.contacto-header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.contacto-header h2{
+    font-size:3rem;
+    color:#1f4f8f;
+    margin-bottom:10px;
+}
+
+.contacto-header p{
+    color:#64748b;
+    font-size:1.1rem;
+    max-width:700px;
+    margin:auto;
+}
+
+.contacto-content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+}
+
+/* MAPA E INFO */
+
+.info-container{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.mapa{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.mapa iframe{
+    width:100%;
+    height:350px;
+    border:none;
+}
+
+.info-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.info-card h3{
+    color:#1f4f8f;
+    margin-bottom:25px;
+}
+
+.info-item{
+    margin-bottom:20px;
+}
+
+.info-item span{
+    display:block;
+    font-weight:700;
+    color:#2b73b6;
+    margin-bottom:5px;
+}
+
+.info-item p{
+    color:#64748b;
+}
+
+/* FORMULARIO */
+
+.formulario-container{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.input-group label{
+    margin-bottom:8px;
+    color:#1f4f8f;
+    font-weight:600;
+}
+
+.input-group input,
+.input-group textarea{
+    padding:14px;
+    border:2px solid #dbe3ec;
+    border-radius:12px;
+    outline:none;
+    font-size:1rem;
+    transition:.3s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus{
+    border-color:#2b73b6;
+    box-shadow:0 0 0 4px rgba(43,115,182,.15);
+}
+
+.btn-enviar{
+    margin-top:10px;
+    border:none;
+    padding:15px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:1rem;
+    font-weight:600;
+    color:white;
+    background:linear-gradient(
+        135deg,
+        #2b73b6,
+        #1f4f8f
+    );
+    transition:.3s;
+}
+
+.btn-enviar:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 25px rgba(31,79,143,.25);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .contacto-content{
+        grid-template-columns:1fr;
+    }
+
+    .contacto-header h2{
+        font-size:2.2rem;
+    }
+
+}
